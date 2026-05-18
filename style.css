@@ -1,0 +1,176 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    font-family: Arial;
+
+    background:
+    linear-gradient(to right, #0f172a, #1e293b);
+
+    color: white;
+
+    min-height: 100vh;
+}
+
+
+
+
+nav{
+     background: rgba(13, 63, 40, 0.8);
+     backdrop-filter: blur(10px);
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 20px 40px;
+
+    position: sticky;
+    top: 0;
+}
+
+nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+
+
+.hero h1{
+    font-size: 60px;
+
+    margin-bottom: 20px;
+
+    background:
+    linear-gradient(to right,#ffffff,#818cf8);
+
+    -webkit-background-clip: text;
+
+    -webkit-text-fill-color: transparent;
+}
+.hero{
+    height: 100vh;
+
+    display: flex;
+    flex-direction: column;
+
+    justify-content: center; 
+    align-items: center;     
+
+    text-align: center;
+}
+.hero h1{
+    font-size: 50px;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    color: #cbd5e1;
+    margin-bottom: 30px;
+    
+}
+
+
+
+button{
+    background:
+    linear-gradient(to right,#6366f1,#8b5cf6);
+
+    color: white;
+
+    border: none;
+
+    padding: 12px 25px;
+
+    border-radius: 10px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+
+    font-weight: bold;
+}
+
+button:hover{
+    background: #4f46e5;
+    transform: scale(1.05);
+}
+
+
+
+.page-title{
+    text-align: center;
+    margin-top: 40px;
+}
+
+
+
+.container{
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+
+    flex-wrap: wrap;
+
+    padding: 40px;
+}
+
+.card{
+    background: rgba(30, 41, 59, 0.8);
+
+    border: 1px solid rgba(255,255,255,0.1);
+
+    width: 250px;
+
+    padding: 25px;
+
+    border-radius: 20px;
+
+    text-align: center;
+
+    transition: 0.3s;
+
+    box-shadow: 0 0 20px rgba(0,0,0,0.3);
+}
+.card:hover{
+    transform: translateY(-10px);
+    box-shadow: 0 0 25px rgba(99,102,241,0.5);
+}
+
+.card h3{
+    margin-bottom: 10px;
+}
+
+.card p{
+    margin-bottom: 5px0;
+    color: #cbd5e1;
+}
+.login-box{
+    width: 300px;
+
+    margin: 120px auto;
+
+    padding: 30px;
+
+    background: #1e293b;
+
+    border-radius: 15px;
+
+    text-align: center;
+}
+
+.login-box input{
+    width: 100%;
+
+    padding: 10px;
+
+    margin: 10px 0;
+
+    border-radius: 8px;
+
+    border: none;
+}
